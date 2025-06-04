@@ -1,2 +1,5 @@
-Open router - 5 cad - Chloe
-Composants DHT - 20 cad - Phil
+| Item               | Price (CAD) | Person |
+|--------------------|-------------|--------|
+| Open router        | 5           | Chloe  |
+| Composants DHT     | 20          | Phil   |
+
